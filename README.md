@@ -1,6 +1,6 @@
 # FilmScore Font
 
-FilmScore is made under the SIL Open Font License, and uses glyphs from other SIL OFL fonts: Bravura, Avrile Serif, and Avrile Sans. The latter were chosen for their legibility at small sizes.
+FilmScore is made under the SIL Open Font License, and uses glyphs from other SIL OFL fonts: Bravura, Noto Serif, and Noto Sans. The latter were chosen for their legibility at small sizes.
 
 ##  
 
@@ -9,6 +9,8 @@ FilmScore is made under the SIL Open Font License, and uses glyphs from other SI
 FilmScore can be used to build streamer, punch, and warning click notations in music notation software, particularly Dorico as currently text objects attached to the top staff are currently (as of Dorico 3.5) the only viable means of producing streamer lines (‘lines’ cannot be hidden in Dorico).
 
 In general, lowercase calls for sans serif glyphs while uppercase calls for serif. This is true of both the streamer color glyphs, as well as the warning click glyphs.
+
+
 
 ## Streamers
 
